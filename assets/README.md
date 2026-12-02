@@ -2,12 +2,9 @@
 
 | File | Used in | Recommended size |
 |---|---|---|
-| `profile.jpg` | Hero circle + About | 400×400px, face centred |
+| `Profile.jpg` | Hero circle + social share image | 800px, face centred |
 | `about.jpg` | About section left column | 800×1000px, portrait |
-| `docdroid-preview.jpg` | DocDroid card | 1280×720px, platform screenshot |
-| `masdist-preview.jpg` | MasDist card | 1280×720px |
-| `nicotineus-preview.jpg` | Nicotineus card | 1280×720px |
-| `sama-preview.jpg` | Sama card | 1280×720px |
+| `docdroid-preview.jpg` | DocDroid card | 1600×900px, app screenshots (sample data only) |
 | `lcnc2025.jpg` | Speaking section | 1280×720px, event/stage photo |
 
 All images fall back gracefully — the site looks complete without them.
